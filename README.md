@@ -1,0 +1,15 @@
+# Concepts learnt and applied in this project
+- **Overloaded Functions:**
+    - Creating multiple functions with the **same name** but different **parameters** (different type or different number of parameters).
+    - The compiler determines which function to call based on the arguments passed.
+- **Variable Scope:**
+    - **Local Variables:** Variables declared inside a function or block `{}`. They are only visible within that block.
+    - **Global Variables:** Variables declared outside of all functions. They are visible anywhere in the file.
+    - **Scope Resolution Operator (`::`):** A tool used to access a global variable when a local variable inside a function shares the exact same name.
+- **Arrays:**
+    - A data structure that can hold multiple values of the **same data type**.
+    - Accessed via an index (starting at 0).
+    - Note: Standard C++ arrays have a fixed size once declared.
+- **The `sizeof()` Operator:**
+    - Determines the size (in bytes) of a variable or data type.
+    - **Array Length Trick:** Calculating the number of elements in an array by dividing the total size of the array by the size of a single element: `sizeof(array) / sizeof(array[0])`.
